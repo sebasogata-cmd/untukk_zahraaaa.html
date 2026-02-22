@@ -170,3 +170,32 @@
 
 </body>
 </html>
+<script>
+  // Love jatuh
+  function createLove() {
+    const love = document.createElement("div");
+    love.classList.add("love");
+    love.innerHTML = "💖";
+    love.style.left = Math.random() * 100 + "vw";
+    love.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(love);
+
+    setTimeout(() => {
+      love.remove();
+    }, 6000);
+  }
+
+  setInterval(createLove, 500);
+
+  // Partikel bulat
+  for (let i = 0; i < 10; i++) {
+    const circle = document.createElement("div");
+    circle.classList.add("circle");
+    let size = Math.random() * 80 + 40;
+    circle.style.width = size + "px";
+    circle.style.height = size + "px";
+    circle.style.left = Math.random() * 100 + "vw";
+    circle.style.top = Math.random() * 100 + "vh";
+    document.body.appendChild(circle);
+  }
+</script>
